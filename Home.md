@@ -10,7 +10,7 @@ Radio Innenansicht:
 ![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Innenansicht.jpg)
 
 Radio Breadboard:
-(Display 20x4 statt 16x2)
+(Display 20x4 statt 16x2 / Raspberry Pi Zero statt Raspberry Pi 1b)
 ![Versuchsaufbau_Steckplatine](https://github.com/42Swampy/webradio/blob/master/Versuchsaufbau_Steckplatine.jpg)
 
 Radio Platine:
