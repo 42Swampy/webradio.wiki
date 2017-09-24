@@ -16,6 +16,8 @@ Radio Breadboard:
 Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Versuchsaufbau_Platine.jpg)
 
+Bauteile Werte:
+
 * Q1 	NPN-Transistor 	Typ NPN (EBC); Paket TO92 [THT]
 * R11 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
 * R12 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
