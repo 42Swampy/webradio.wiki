@@ -18,8 +18,8 @@ Radio Platine:
 
 Bauteile Werte:
 
-1. 1 * NPN-Transistor NPN (EBC); Paket TO92 [THT]
-1. 5 * 1kΩ Widerstand
-1. 1 * 470Ω Widerstand
-1. 1 * 100Ω Widerstand
-1. 1 * 222Ω Widerstand
+* 1 * NPN-Transistor NPN (EBC); Paket TO92 [THT]
+* 5 * 1kΩ Widerstand
+* 1 * 470Ω Widerstand
+* 1 * 100Ω Widerstand
+* 1 * 222Ω Widerstand
