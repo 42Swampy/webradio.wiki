@@ -18,12 +18,8 @@ Radio Platine:
 
 Bauteile Werte:
 
-* Q1 	NPN-Transistor 	Typ NPN (EBC); Paket TO92 [THT]
-* R11 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R12 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R13 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R14 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R16 	470Ω Resistor 	bands 4; Widerstand 470Ω; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R17 	100Ω Resistor 	bands 4; Widerstand 100Ω; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R18 	220Ω Resistor 	bands 4; Widerstand 220Ω; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
-* R19 	1kΩ Resistor 	bands 4; Widerstand 1kΩ; Toleranz ±5%; Paket THT; Beinchenabstand 400 mil
+1. 1 * NPN-Transistor NPN (EBC); Paket TO92 [THT]
+1. 5 * 1kΩ Widerstand
+1. 1 * 470Ω Widerstand
+1. 1 * 100Ω Widerstand
+1. 1 * 222Ω Widerstand
