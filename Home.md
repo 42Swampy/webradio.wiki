@@ -23,3 +23,4 @@ Bauteile Werte:
 * 1 * 470Ω Widerstand
 * 1 * 100Ω Widerstand
 * 1 * 222Ω Widerstand
+* 1 * RGB LED
