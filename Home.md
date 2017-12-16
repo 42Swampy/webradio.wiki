@@ -32,17 +32,17 @@ https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
 **Raspbian Lite (Stretch):**
 
 `sudo apt-get update`    
-`sudo apt-get upgrade`
-`sudo apt-get install mpd`
-`sudo apt-get install mpc`
-`sudo apt-get install python3-feedparser`
-`sudo apt-get install python3-rpi.gpio`
+`sudo apt-get upgrade`    
+`sudo apt-get install mpd`    
+`sudo apt-get install mpc`    
+`sudo apt-get install python3-feedparser`    
+`sudo apt-get install python3-rpi.gpio`    
 
-**Dateien in das eigene Homeverzeichnis kopieren**
-https://github.com/42Swampy/webradio/tree/master/home/pi
+**Dateien in das eigene Homeverzeichnis kopieren**    
+https://github.com/42Swampy/webradio/tree/master/home/pi    
 
-**Dateien in entsprechende Verzeichnisse kopieren**
-https://github.com/42Swampy/webradio/tree/master/Systemdateien
-/usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)
-/etc/mpd.conf
-/etc/rc.local
+**Dateien in entsprechende Verzeichnisse kopieren**    
+https://github.com/42Swampy/webradio/tree/master/Systemdateien    
+/usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
+/etc/mpd.conf    
+/etc/rc.local    
