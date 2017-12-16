@@ -39,6 +39,7 @@ Basis: Raspbian Lite (Stretch)
 `sudo apt-get install mpc`    
 `sudo apt-get install python3-feedparser`    
 `sudo apt-get install python3-rpi.gpio`    
+`sudo apt-get install pmount`    
 
 * Dateien in das eigene Homeverzeichnis kopieren      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
@@ -48,4 +49,9 @@ Basis: Raspbian Lite (Stretch)
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
   /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
   /etc/mpd.conf    
-  /etc/rc.local    
+  /etc/rc.local
+  /etc/udev/rules.d/usbstick.rules    
+  /lib/systemd/system/usbstick-handler@.service    
+  /usr/local/bin/cpmount     
+
+`sudo chmod 0777 /usr/local/bin/cpmount`    
