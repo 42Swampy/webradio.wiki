@@ -17,7 +17,7 @@ Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Versuchsaufbau_Platine.jpg)
 
 Schaltplan:
-![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Schaltplan.svg)
+![Schaltplan](https://github.com/42Swampy/webradio/blob/master/Schaltplan.svg)
 
 Bauteile Werte:
 
