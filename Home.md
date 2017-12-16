@@ -16,6 +16,9 @@ Radio Breadboard:
 Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Versuchsaufbau_Platine.jpg)
 
+Schaltplan:
+![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Schaltplan.svg)
+
 Bauteile Werte:
 
 * 1 * NPN-Transistor NPN (EBC); Paket TO92 [THT]
