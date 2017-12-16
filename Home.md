@@ -26,8 +26,7 @@ Radio Platine:
 * 1 * RGB LED
 
 **Schaltplan:**
-
-https://github.com/42Swampy/webradio/blob/master/Schaltplan.svg
+![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf)
 
 **Raspbian Lite:**
 
