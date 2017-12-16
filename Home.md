@@ -25,6 +25,10 @@ Radio Platine:
 * 1 * 222Ω Widerstand
 * 1 * RGB LED
 
+**Schaltplan:**
+
+https://github.com/42Swampy/webradio/blob/master/Schaltplan.svg
+
 **Raspbian Lite:**
 
 * sudo apt-get update
