@@ -49,7 +49,7 @@ Basis: Raspbian Lite (Stretch)
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
   /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
   /etc/mpd.conf    
-  /etc/rc.local
+  /etc/rc.local    
   /etc/udev/rules.d/usbstick.rules    
   /lib/systemd/system/usbstick-handler@.service    
   /usr/local/bin/cpmount     
