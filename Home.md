@@ -16,7 +16,7 @@ Radio Breadboard:
 Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Versuchsaufbau_Platine.jpg)
 
-Bauteile Werte:
+**Bauteile Werte:**
 
 * 1 * NPN-Transistor BC338
 * 5 * 1kΩ Widerstand
@@ -25,7 +25,7 @@ Bauteile Werte:
 * 1 * 222Ω Widerstand
 * 1 * RGB LED
 
-Raspbian Lite:
+**Raspbian Lite:**
 
 * sudo apt-get update
 * sudo apt-get upgrade
