@@ -27,9 +27,9 @@ Bauteile Werte:
 
 Raspbian Lite:
 
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install mpd
-sudo apt-get install mpc
-sudo apt-get install python3-feedparser
-sudo apt-get install python3-rpi.gpio
+* sudo apt-get update
+* sudo apt-get upgrade
+* sudo apt-get install mpd
+* sudo apt-get install mpc
+* sudo apt-get install python3-feedparser
+* sudo apt-get install python3-rpi.gpio
