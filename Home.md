@@ -40,12 +40,12 @@ Basis: Raspbian Lite (Stretch)
 `sudo apt-get install python3-feedparser`    
 `sudo apt-get install python3-rpi.gpio`    
 
-**Dateien in das eigene Homeverzeichnis kopieren**    
-https://github.com/42Swampy/webradio/tree/master/home/pi    
-(./wlan/wlan.sh nur nötig bei meinem Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU))    
+* Dateien in das eigene Homeverzeichnis kopieren      
+  https://github.com/42Swampy/webradio/tree/master/home/pi    
+  (./wlan/wlan.sh nur nötig bei meinem Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU))    
 
-**Dateien in entsprechende Verzeichnisse kopieren**    
-https://github.com/42Swampy/webradio/tree/master/Systemdateien    
-/usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
-/etc/mpd.conf    
-/etc/rc.local    
+* Dateien in entsprechende Verzeichnisse kopieren       
+  https://github.com/42Swampy/webradio/tree/master/Systemdateien    
+  /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
+  /etc/mpd.conf    
+  /etc/rc.local    
