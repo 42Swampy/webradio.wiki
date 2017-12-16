@@ -29,7 +29,7 @@ Radio Platine:
 
 https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
 
-**Raspbian Lite:**
+**Raspbian Lite (Stretch):**
 
 * sudo apt-get update
 * sudo apt-get upgrade
