@@ -18,9 +18,18 @@ Radio Platine:
 
 Bauteile Werte:
 
-* 1 * NPN-Transistor NPN (EBC); Paket TO92 [THT]
+* 1 * NPN-Transistor BC338
 * 5 * 1kΩ Widerstand
 * 1 * 470Ω Widerstand
 * 1 * 100Ω Widerstand
 * 1 * 222Ω Widerstand
 * 1 * RGB LED
+
+Raspbian Lite:
+
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install mpd
+sudo apt-get install mpc
+sudo apt-get install python3-feedparser
+sudo apt-get install python3-rpi.gpio
