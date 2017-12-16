@@ -29,7 +29,9 @@ Radio Platine:
 
 https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
 
-**Raspbian Lite (Stretch):**
+**System vorbereiten:**
+
+Basis: Raspbian Lite (Stretch)
 
 `sudo apt-get update`    
 `sudo apt-get upgrade`    
