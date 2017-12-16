@@ -37,3 +37,12 @@ https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
 * sudo apt-get install mpc
 * sudo apt-get install python3-feedparser
 * sudo apt-get install python3-rpi.gpio
+
+* Dateien in das eigene Homeverzeichnis kopieren
+  https://github.com/42Swampy/webradio/tree/master/home/pi
+
+* Dateien in entsprechende Verzeichnisse kopieren
+  https://github.com/42Swampy/webradio/tree/master/Systemdateien
+  /usr/share/alsa/alsa.conf
+  /etc/mpd.conf
+  /etc/rc.local
