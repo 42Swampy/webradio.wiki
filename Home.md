@@ -22,7 +22,7 @@ Bauplaene Gehaeuse:
 https://github.com/42Swampy/webradio/tree/master/Gehaeuse    
 (Unterschiede im fertigen Modell: Dickerer Holzrahmen (Ober-, Unterseite und Seitenteile) in dem das Frontpanel und die Rueckseite eingefasst sind. Stabilität wurde dadurch erhöht und es konnte auf die Leisten verzichtet werden.)
 
-**Bauteile Werte:**
+**Bauteile / Werte:**
 
 * 1 * NPN-Transistor BC337-16
 * 5 * 1kΩ Widerstand
@@ -32,7 +32,8 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 * 1 * RGB LED (RGB-LED, 5 mm, 4000 ... 8000 mcd, 4-Pin)
 * 1 * LCD 204B BL (LCD Dot-Matrix-Modul, 4x20 Zeichen, blau)
 * 1 * Stiftleiste (2,54 mm, 1X16, gerade)
-* 1 * Stiftleiste (2x13pol, gerade, RM 2,54)    
+* 1 * Stiftleiste (2x13pol, gerade, RM 2,54)
+* 1 * SNT MW60-DA (Schaltnetzteil, geschlossen, 5V+12V/60W)    
 
 **Schaltplan:**
 
