@@ -24,12 +24,15 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 
 **Bauteile Werte:**
 
-* 1 * NPN-Transistor BC338
+* 1 * NPN-Transistor BC337-16
 * 5 * 1kΩ Widerstand
 * 1 * 470Ω Widerstand
 * 1 * 100Ω Widerstand
 * 1 * 222Ω Widerstand
-* 1 * RGB LED
+* 1 * RGB LED (RGB-LED, 5 mm, 4000 ... 8000 mcd, 4-Pin)
+* 1 * LCD 204B BL (LCD Dot-Matrix-Modul, 4x20 Zeichen, blau)
+* 1 * Stiftleiste (2,54 mm, 1X16, gerade)
+* 1 * Stiftleiste (2x13pol, gerade, RM 2,54)    
 
 **Schaltplan:**
 
