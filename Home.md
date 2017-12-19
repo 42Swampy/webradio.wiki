@@ -56,8 +56,6 @@ Weitere Elektronik:
 * 1 * Raspberry Pi Zero
 * 1 * 40pol. Stiftleiste, gerade, RM 2,54
 * 12 * Flexible Drahtbrücken,15cm,Buchse-Buchse
-
-Ohne Elektronik
 * 1 * KNOPF 14-6 SW (Drehknopf ohne Markierung für 6mm-Achse)
 * 1 * DECKEL 14M RT (Abdeckkappe für KNOPF 14...)
 * 1 * EBF A-5 S (Einbaufassung, 5mm, Aussenreflektor, schwarz)
