@@ -16,6 +16,12 @@ Radio Breadboard:
 Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Platine.jpg)
 
+**Gehaeuse:**
+
+Bauplaene Gehaeuse:    
+https://github.com/42Swampy/webradio/tree/master/Gehaeuse    
+(Im fertigen Modell: Dickerer Holzrahmen (Ober-, Unterseite und Seitenteile) in dem das Frontpanel und die Rückseite eingefasst sind. Dadurch wurde die Stabilität erhöht!)
+
 **Bauteile Werte:**
 
 * 1 * NPN-Transistor BC338
