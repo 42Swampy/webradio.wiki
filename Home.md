@@ -33,7 +33,20 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 * 1 * LCD 204B BL (LCD Dot-Matrix-Modul, 4x20 Zeichen, blau)
 * 1 * Stiftleiste (2,54 mm, 1X16, gerade)
 * 1 * Stiftleiste (2x13pol, gerade, RM 2,54)
-* 1 * SNT MW60-DA (Schaltnetzteil, geschlossen, 5V+12V/60W)    
+* 2 * Pfostenbuchse (26-polig, mit Zugentlastung)
+* 1 * Flachbandkabel (AWG28, 26-pol., grau, 3m-Ring)
+* 1 * SNT MW60-DA (Schaltnetzteil, geschlossen, 5V+12V/60W)
+* 2 * VIS FR 8-8 (VISATON Breitbandlautsprecher, 8cm)
+* 1 * LOGILINK UA0141A (Logilink USB 2.0 Hub 4-Port mit Netzteil, Metall)
+* 1 * EDI EW-7612UAN v1 (300 MBit/s WLan b/g/n - USB 2.0 Adapter)
+* 1 * Punkt-Streifenrasterplatine (Hartpapier, 160x100mm)
+* 1 * WIPPE 1801.6115 (Wippschalter, 1-pol, AUS, schwarz I-O)
+* 4 * T 9141 RT (Taster, Schließer 1-polig, unbeleuchtet, rot)
+* 4 * RING 9242 (Sicherungsring für Taster der Serie 0041.xx)
+* 1 * Netzkabeleinbaustecker (Euro. Ausführung)
+* 1 * Netzzuleitung (m. Eurostecker, schwarz, 1,3 m)
+* 1 * Creative Sound Blaster Play! (Soundkarte - 16-Bit)
+* 1 * DROK® TA2024B Digital Audio Verstärker-Brett HIFI AMP-Modul 2 Kanal 3A/12V Stromversorgung mit 2200uF/16V große elektrische Kapazität für Computer PC-Lautsprecher DIY 
 
 **Schaltplan:**
 
