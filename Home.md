@@ -16,13 +16,13 @@ Radio Breadboard:
 Radio Platine:
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Platine.jpg)
 
-**Gehäuse:**
+## Gehäuse:
 
 Baupläne Gehäuse:    
 https://github.com/42Swampy/webradio/tree/master/Gehaeuse    
 (Unterschiede im fertigen Modell: Dickerer Holzrahmen (Ober-, Unterseite und Seitenteile) in dem das Frontpanel und die Rückseite eingefasst sind. Stabilität wurde dadurch erhöht und es konnte auf die Leisten verzichtet werden.)
 
-**Bauteile / Werte:**
+## Bauteile / Werte:
 
 Platine:
 * 1 * Punkt-Streifenrasterplatine (Hartpapier, 160x100mm)
@@ -62,11 +62,11 @@ Weitere Elektronik:
 * 4 * RING 9242 (Sicherungsring für Taster der Serie 0041.xx)
 
 
-**Schaltplan:**
+## Schaltplan:
 
 https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
 
-**System vorbereiten:**
+## System vorbereiten:
 
 Basis: Raspbian Lite (Stretch)
 
