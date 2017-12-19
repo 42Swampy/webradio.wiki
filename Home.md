@@ -62,6 +62,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 * 1 * DECKEL 14M RT (Abdeckkappe für KNOPF 14...)
 * 1 * EBF A-5 S (Einbaufassung, 5mm, Aussenreflektor, schwarz)
 * 4 * RING 9242 (Sicherungsring für Taster der Serie 0041.xx)
+* div. Kabel und Stecker für die Verbindungen
 
 
 ## Schaltplan:
