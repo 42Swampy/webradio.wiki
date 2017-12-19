@@ -1,25 +1,28 @@
 # Willkommen zur WIKI meines Webradios!
 
-Frontansicht:
+### Frontansicht:
 ![Frontansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Front.jpg)
 
-Radio komplett:
+### Radio komplett:
 ![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Radio_komplett.jpg)
 
-Radio Innenansicht:
+### Radio Innenansicht:
 ![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht.jpg)
 
-Radio Breadboard:
+## Radio Breadboard (für die ersten Versuche):
 (Display 20x4 statt 16x2 / Raspberry Pi Zero statt Raspberry Pi 1B)
 ![Versuchsaufbau_Steckplatine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Steckplatine.jpg)
 
-Radio Platine:
+### Radio Platine:   
+
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Platine.jpg)
 
 ## Gehäuse:
 
 Baupläne Gehäuse:    
-https://github.com/42Swampy/webradio/tree/master/Gehaeuse    
+
+https://github.com/42Swampy/webradio/tree/master/Gehaeuse
+    
 (Unterschiede im fertigen Modell: Dickerer Holzrahmen (Ober-, Unterseite und Seitenteile) in dem das Frontpanel und die Rückseite eingefasst sind. Stabilität wurde dadurch erhöht und es konnte auf die Leisten verzichtet werden.)
 
 ## Bauteile / Werte:
