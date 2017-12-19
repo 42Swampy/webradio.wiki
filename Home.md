@@ -29,7 +29,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 ### Platine:
 * 1 * Punkt-Streifenrasterplatine (Hartpapier, 160x100mm)
 * 1 * Stiftleiste (2,54 mm, 1X16, gerade)
-* 1 * Stiftleiste (2,54 mm, 2X2, gerade)
+* 3 * Stiftleiste (2,54 mm, 2X2, gerade)
 * 1 * Stiftleiste (2x13pol, gerade, RM 2,54)
 * 1 * NPN-Transistor BC337-16
 * 5 * 1kΩ Widerstand
