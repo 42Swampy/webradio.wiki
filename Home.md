@@ -31,8 +31,8 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 * 1 * 222Ω Widerstand
 * 1 * RGB LED (RGB-LED, 5 mm, 4000 ... 8000 mcd, 4-Pin)
 * 1 * LCD 204B BL (LCD Dot-Matrix-Modul, 4x20 Zeichen, blau)
-* 1 * Stiftleiste (2,54 mm, 1X16, gerade)
-* 1 * Stiftleiste (2x13pol, gerade, RM 2,54)
+* 2 * Stiftleiste (2,54 mm, 1X16, gerade)
+* 2 * Stiftleiste (2x13pol, gerade, RM 2,54)
 * 2 * Pfostenbuchse (26-polig, mit Zugentlastung)
 * 1 * Flachbandkabel (AWG28, 26-pol., grau, 3m-Ring)
 * 1 * SNT MW60-DA (Schaltnetzteil, geschlossen, 5V+12V/60W)
@@ -47,6 +47,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 * 1 * Netzzuleitung (m. Eurostecker, schwarz, 1,3 m)
 * 1 * Creative Sound Blaster Play! (Soundkarte - 16-Bit)
 * 1 * DROK® TA2024B Digital Audio Verstärker-Brett HIFI AMP-Modul 2 Kanal 3A/12V Stromversorgung mit 2200uF/16V große elektrische Kapazität für Computer PC-Lautsprecher DIY 
+* 1 * Raspberry Pi Zero
 
 **Schaltplan:**
 
