@@ -26,7 +26,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 
 ## Bauteile / Werte:
 
-Platine:
+### Platine:
 * 1 * Punkt-Streifenrasterplatine (Hartpapier, 160x100mm)
 * 1 * Stiftleiste (2,54 mm, 1X16, gerade)
 * 1 * Stiftleiste (2,54 mm, 2X2, gerade)
@@ -38,7 +38,7 @@ Platine:
 * 1 * 222Ω Widerstand
 * Viele Drahtbrücken
 
-Weitere Elektronik:
+### Weitere Elektronik:
 * 1 * RGB LED (RGB-LED, 5 mm, 4000 ... 8000 mcd, 4-Pin)
 * 1 * LCD 204B BL (LCD Dot-Matrix-Modul, 4x20 Zeichen, blau)
 * 1 * Stiftleiste (2,54 mm, 1X16, gerade)
