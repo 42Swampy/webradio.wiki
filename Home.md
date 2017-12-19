@@ -14,7 +14,6 @@
 ![Versuchsaufbau_Steckplatine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Steckplatine.jpg)
 
 ### Radio Platine:   
-
 ![Versuchsaufbau_Platine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Platine.jpg)
 
 ## Gehäuse:
