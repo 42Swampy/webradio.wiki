@@ -24,6 +24,10 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
     
 (Unterschiede im fertigen Modell: Dickerer Holzrahmen (Ober-, Unterseite und Seitenteile) in dem das Frontpanel und die Rückseite eingefasst sind. Stabilität wurde dadurch erhöht und es konnte auf die Leisten verzichtet werden.)
 
+## Schematische Darstellung:    
+
+https://github.com/42Swampy/webradio/tree/master/Schema/Shema.pdf
+
 ## Bauteile / Werte:
 
 ### Platine:
