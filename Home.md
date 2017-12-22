@@ -26,7 +26,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 
 ## Schematische Darstellung:    
 
-https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf
+https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf    
 (erstellt mit Dia)
 
 ## Bauteile / Werte:
@@ -73,7 +73,7 @@ https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf
 
 ## Schaltplan:
 
-https://github.com/42Swampy/webradio/blob/master/Schaltplan/Schaltplan.pdf
+https://github.com/42Swampy/webradio/blob/master/Schaltplan/Schaltplan.pdf    
 (erstellt mit KiCad)
 
 ## System vorbereiten:
