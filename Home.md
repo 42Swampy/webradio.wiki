@@ -26,7 +26,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 
 ## Schematische Darstellung:    
 
-https://github.com/42Swampy/webradio/tree/master/Schema/Shema.pdf
+https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf
 
 ## Bauteile / Werte:
 
