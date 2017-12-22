@@ -68,7 +68,7 @@ https://github.com/42Swampy/webradio/tree/master/Gehaeuse
 
 ## Schaltplan:
 
-https://github.com/42Swampy/webradio/blob/master/Schaltplan.pdf
+https://github.com/42Swampy/webradio/blob/master/Schaltplan/Schaltplan.pdf
 
 ## System vorbereiten:
 
