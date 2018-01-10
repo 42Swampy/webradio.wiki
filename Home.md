@@ -68,7 +68,7 @@ https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf
 * 1 * DECKEL 14M RT (Abdeckkappe für KNOPF 14...)
 * 1 * EBF A-5 S (Einbaufassung, 5mm, Aussenreflektor, schwarz)
 * 4 * RING 9242 (Sicherungsring für Taster der Serie 0041.xx)
-* 1 * USB-Netzteil
+* 1 * Massetrennfilter, SNI-1/3.5 Entstörfilter 3.5mm Klinke Ground Loop Isolator
 * div. Kabel und Stecker für die Verbindungen
 
 
