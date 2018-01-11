@@ -55,7 +55,7 @@ https://github.com/42Swampy/webradio/tree/master/Schema/Schema_Radio.pdf
 * 2 * VIS SG 1138 (VISATON Schutzgitter für VIS FRS 8)
 * 1 * LOGILINK UA0141A (Logilink USB 2.0 Hub 4-Port mit Netzteil, Metall)
 * 1 * EDI EW-7612UAN v1 (300 MBit/s WLan b/g/n - USB 2.0 Adapter)
-* 1 * Nano-bluetooth-usb-adapter
+* 1 * Nano-Bluetooth-USB-Adapter
 * 1 * WIPPE 1801.6115 (Wippschalter, 1-pol, AUS, schwarz I-O)
 * 4 * T 9141 RT (Taster, Schließer 1-polig, unbeleuchtet, rot)
 * 1 * Netzkabeleinbaustecker (Euro. Ausführung)
@@ -107,7 +107,7 @@ Basis: Raspbian Lite (Stretch)
 `sudo chmod 0777 /usr/local/bin/cpmount`
 
 * Bluetooth-Geräte koppeln:
-  * bluetoothctl (in der Konsole starten)
+  `bluetoothctl` (in der Konsole starten)
     * agent on
     * pairable on
     * scan on
