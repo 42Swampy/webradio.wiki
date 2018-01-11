@@ -109,11 +109,11 @@ Basis: Raspbian Lite (Stretch)
 * Bluetooth-Geräte koppeln:   
   `bluetoothctl` 
   (in der Konsole starten)
-    * agent on
-    * pairable on
-    * scan on
-    * scan off
-    * pair xx:xx:xx:xx:xx:xx (MAC-Adresse vom Bluetoothgerät, welches bei "scan on" angezeigt wird)
-    * trust xx:xx:xx:xx:xx:xx
-    * connect xx:xx:xx:xx:xx:xx
-    * exit
+  * agent on
+  * pairable on
+  * scan on
+  * scan off
+  * pair xx:xx:xx:xx:xx:xx (MAC-Adresse vom Bluetoothgerät, welches bei "scan on" angezeigt wird)
+  * trust xx:xx:xx:xx:xx:xx
+  * connect xx:xx:xx:xx:xx:xx
+  * exit
