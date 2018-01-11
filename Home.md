@@ -107,7 +107,8 @@ Basis: Raspbian Lite (Stretch)
 `sudo chmod 0777 /usr/local/bin/cpmount`
 
 * Bluetooth-Geräte koppeln:
-  `bluetoothctl` (in der Konsole starten)
+  `bluetoothctl` 
+  (in der Konsole starten)
     * agent on
     * pairable on
     * scan on
