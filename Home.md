@@ -109,6 +109,8 @@ Basis: Raspbian Lite (Stretch)
 * Bluetooth-Geräte koppeln:   
   `bluetoothctl` 
   (in der Konsole starten)
+  * power on
+  * default-agent
   * agent on
   * pairable on
   * scan on
