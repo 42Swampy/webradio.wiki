@@ -1,4 +1,4 @@
-## System vorbereiten:
+### System vorbereiten:
 
 Basis: Raspbian Lite (Stretch)
 
