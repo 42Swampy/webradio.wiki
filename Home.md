@@ -1,5 +1,8 @@
 # Willkommen zur WIKI meines Webradios!
 
+## Frontansicht:
+![Frontansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Front.jpg)
+
 Seit dem Raspberry Pi kam wieder ein kleines Programmierfieber über mich und ich wollte mir ein Internetradio bauen.
 Dies ist das bisherige Ergebnis und es funktioniert.
 Da ich kaum Grundwissen in der Elektronik hab, ist der Schaltplan sicherlich nicht optimal.
