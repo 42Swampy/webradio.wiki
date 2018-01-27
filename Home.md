@@ -6,3 +6,4 @@ Da ich kaum Grundwissen in der Elektronik hab, ist der Schaltplan sicherlich nic
 Auch der Programmcode ist noch sehr verbesserungswürdig.
 
 Trotzdem bin ich stolz, es bis zum bisherigen Zustand geschafft habe.
+Ich werde auch in Zukunft versuchen das Radio noch weiter zu optimieren und eigene Ideen umzusetzen.
