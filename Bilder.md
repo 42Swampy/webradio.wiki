@@ -5,7 +5,7 @@
 ![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Display.jpg)
 
 ### Radio Rückansicht:
-![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Rueckseite.jpg)
+![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Rueckansicht.jpg)
 
 ### Radio Antenne:
 ![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Antenne.jpg)
