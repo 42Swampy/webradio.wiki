@@ -2,19 +2,19 @@
 ![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Radio_komplett.jpg)
 
 ### Radio Display:
-![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Display.jpg)
+![Radio_Display](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Display.jpg)
 
 ### Radio Rückansicht:
-![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Rueckansicht.jpg)
+![Radio_Back](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Rueckansicht.jpg)
 
 ### Radio Antenne:
-![Radio_komplett](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Antenne.jpg)
+![Radio_Antenne](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Antenne.jpg)
 
 ### Radio Innenansicht:
 ![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht.jpg)
-![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht2.jpg)
-![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht3.jpg)
-![Innenansicht](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht4.jpg)
+![Innenansicht2](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht2.jpg)
+![Innenansicht3](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht3.jpg)
+![Innenansicht4](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht4.jpg)
 
 ### Radio Breadboard (für die ersten Versuche):
 (Display 20x4 statt 16x2 / Raspberry Pi Zero statt Raspberry Pi 1B)
