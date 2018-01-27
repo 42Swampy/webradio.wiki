@@ -45,3 +45,5 @@ fi
 
 
 `sudo chmod 0777 /usr/local/bin/cpmount`
+
+(gefunden auf https://raspberrypi.stackexchange.com/questions/66169/auto-mount-usb-stick-on-plug-in-without-uuid)
