@@ -1,4 +1,4 @@
-* Bluetooth-Geräte koppeln:   
+## Bluetooth-Geräte koppeln:   
   `bluetoothctl` 
   (in der Konsole starten)
   * power on
