@@ -6,5 +6,4 @@ Dies ist das bisherige Ergebnis und es funktioniert.
 Da ich kaum Grundwissen in der Elektronik hab, ist der Schaltplan sicherlich nicht optimal.
 Auch der Programmcode ist noch sehr verbesserungswürdig.
 
-Trotzdem bin ich stolz, es bis zum bisherigen Zustand geschafft zu haben.
-Ich werde auch in Zukunft versuchen das Radio weiter zu optimieren und eigene Ideen umzusetzen.
+Trotzdem bin ich stolz, es bis zum bisherigen Zustand geschafft zu haben und werde auch in Zukunft versuchen das Radio weiter zu optimieren und eigene Ideen umzusetzen.
