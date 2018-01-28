@@ -22,7 +22,7 @@ ExecStop=/usr/bin/pumount /dev/%I
 ### Erstellen: /usr/local/bin/cpmount
 ### Hinzufügen:
 
-#!/bin/bash  
+```{r}#!/bin/bash  
 if mountpoint -q /media/usb1  
 then  
    if mountpoint -q /media/usb2  
@@ -44,7 +44,8 @@ then
    fi  
 else  
    /usr/bin/pmount --umask 000 --noatime -w --sync $1 usb0  
-fi  
+fi 
+``` 
 
 
 `sudo chmod 0777 /usr/local/bin/cpmount`
