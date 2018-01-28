@@ -3,8 +3,7 @@
 ### Erstellen: /etc/udev/rules.d/usbstick.rules
 ### Hinzufügen:
 
-```{r}ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"
-```
+`ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"`
 
 ### Erstellen: /lib/systemd/system/usbstick-handler@.service
 ### Hinzufügen:
