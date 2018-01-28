@@ -1,5 +1,3 @@
-`sudo apt-get install pmount`
-
 ### Erstellen: /etc/udev/rules.d/usbstick.rules
 ### Hinzufügen:
 
