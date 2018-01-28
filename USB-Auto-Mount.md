@@ -3,12 +3,13 @@
 ### Erstellen: /etc/udev/rules.d/usbstick.rules
 ### Hinzufügen:
 
-ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"
+```{r}ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"
+```
 
 ### Erstellen: /lib/systemd/system/usbstick-handler@.service
 ### Hinzufügen:
 
-[Unit]  
+```{r}[Unit]  
 Description=Mount USB sticks  
 BindsTo=dev-%i.device  
 After=dev-%i.device  
@@ -18,6 +19,7 @@ Type=oneshot
 RemainAfterExit=yes  
 ExecStart=/usr/local/bin/cpmount /dev/%I  
 ExecStop=/usr/bin/pumount /dev/%I  
+```
 
 ### Erstellen: /usr/local/bin/cpmount
 ### Hinzufügen:
