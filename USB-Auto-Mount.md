@@ -1,3 +1,5 @@
+Eine Zwischenlösung, da `usbmount` unter Raspbian Stretch nicht mehr funktionierte. Jetzt scheint es gefixt zu sein.
+
 ### Erstellen: /etc/udev/rules.d/usbstick.rules
 ### Hinzufügen:
 
