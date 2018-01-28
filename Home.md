@@ -8,4 +8,4 @@ Auch der Programmcode ist noch sehr verbesserungswürdig.
 
 Trotzdem bin ich stolz, es bis zum bisherigen Zustand geschafft zu haben und werde auch in Zukunft versuchen das Radio weiter zu optimieren und eigene Ideen umzusetzen.
 
-Teile im Quellcode (Display) sind von http://www.schnatterente.net/ und http://www.raspberrypi-spy.co.uk/ übernommen. Die Stellen sind im Quellcode als Kommentare gekennzeichnet.
+Teile im Quellcode (Display) sind von http://www.schnatterente.net/ und http://www.raspberrypi-spy.co.uk/ übernommen. Die Stellen sind im Quellcode vorweg mit Kommentaren gekennzeichnet.
