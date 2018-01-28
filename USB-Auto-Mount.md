@@ -1,10 +1,12 @@
 `sudo apt-get install pmount`
 
 ### Erstellen: /etc/udev/rules.d/usbstick.rules
+### Hinzufügen:
 
 ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"
 
 ### Erstellen: /lib/systemd/system/usbstick-handler@.service
+### Hinzufügen:
 
 [Unit]  
 Description=Mount USB sticks  
@@ -18,6 +20,7 @@ ExecStart=/usr/local/bin/cpmount /dev/%I
 ExecStop=/usr/bin/pumount /dev/%I  
 
 ### Erstellen: /usr/local/bin/cpmount
+### Hinzufügen:
 
 #!/bin/bash  
 if mountpoint -q /media/usb1  
