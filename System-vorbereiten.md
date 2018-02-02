@@ -2,7 +2,8 @@
 
 Basis: Raspbian Lite (Stretch)
 
-```{r}sudo apt-get update    
+```{r}sudo apt-get update  
+sudo apt-get update  
 sudo apt-get upgrade    
 sudo apt-get install mpd    
 sudo apt-get install mpc    
