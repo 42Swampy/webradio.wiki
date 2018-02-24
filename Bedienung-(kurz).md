@@ -55,3 +55,5 @@ Radiomodus
 USB-Modus  
 * Blau:  
 Bluetoothmodus  
+
+(Displaybilder mit Hilfe von http://avtanski.net/projects/lcd/ erstellt)
