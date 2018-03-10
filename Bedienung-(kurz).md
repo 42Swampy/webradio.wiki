@@ -58,4 +58,19 @@ USB-Modus
 * Blau:  
 Bluetoothmodus  
 
+## Dateien (Radiosender,RSS-Feeds und Wetter):
+
+/home/pi/playlists:  
+
+* radiosender.m3u  
+Beinhaltet die Radiosender  
+* rssfeeds.m3u  
+Beinhaltet die rss-Feeds  
+* wetter_orte.m3u  
+Beinhaltet die Wetterorte  
+
+(Diese Dateien können nach eigenem Wunsch angepasst werden)
+
+
+
 (Displaybilder mit Hilfe von http://avtanski.net/projects/lcd/ erstellt)
