@@ -41,6 +41,7 @@ Programmierbar in 10 Minuten-Schritten
 Zeit bis zum Herunterfahren wird angezeigt 
 * Wetter  
 Bis jetzt nur deutsche Ortschaften  
+Noch etwas experimentell  
 (Bedienung wie bei Radio)   
 * Bluetooth  
 Noch etwas experimentell  
