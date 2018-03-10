@@ -38,9 +38,11 @@ Display und LED wird ausgeschaltet
 Uhrzeit und Datum wird angezeigt  
 Timer kann ein- und ausgeschaltet werden  
 Programmierbar in 10 Minuten-Schritten  
-Zeit bis zum Herunterfahren wird angezeigt  
+Zeit bis zum Herunterfahren wird angezeigt 
+* Wetter  
+(Bedienung wie bei Radio)   
 * Bluetooth  
-Noch etwas experimentel  
+Noch etwas experimentell  
 Nur für eingehendes Bluetoothaudio
 * Modus USB  
 Shuffle (an, aus)  
