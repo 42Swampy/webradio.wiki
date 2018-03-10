@@ -10,7 +10,8 @@ sudo apt-get install mpc
 sudo apt-get install python3-feedparser    
 sudo apt-get install python3-rpi.gpio    
 sudo apt-get install pmount     
-sudo apt-get install bluealsa  
+sudo apt-get install bluealsa 
+sudo apt-get install ansiweather 
 ```
 
 * Dateien in das eigene Homeverzeichnis kopieren      
