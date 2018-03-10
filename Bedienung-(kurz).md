@@ -65,12 +65,11 @@ Bluetoothmodus
 * radiosender.m3u  
 Beinhaltet die Radiosender  
 * rssfeeds.m3u  
-Beinhaltet die rss-Feeds  
+Beinhaltet die RSS-Feeds  
 * wetter_orte.m3u  
 Beinhaltet die Wetterorte  
 
-(Diese Dateien können nach eigenem Wunsch angepasst werden)
-
-
-
+Diese Dateien können nach eigenem Wunsch angepasst werden  
+  
+  
 (Displaybilder mit Hilfe von http://avtanski.net/projects/lcd/ erstellt)
