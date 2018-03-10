@@ -32,7 +32,7 @@ egal welcher Modus gerade aktiv ist
 * Nachtmodus  
 Display und LED wird ausgeschaltet  
 (bis eine Taste gedrückt wird)  
-* RSS-Feeds
+* RSS-Feeds  
 (Bedienung wie bei Radio)   
 * Uhr/Timer  
 Uhrzeit und Datum wird angezeigt  
