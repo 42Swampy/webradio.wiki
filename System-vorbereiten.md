@@ -25,7 +25,7 @@ sudo apt-get install ansiweather
   /etc/rc.local    
   /etc/udev/rules.d/usbstick.rules    
   /lib/systemd/system/usbstick-handler@.service    
-  /usr/local/bin/cpmount 
+  /usr/local/bin/cpmount    
   /lib/systemd/system/bluealsa.service  
 
 `sudo chmod 0777 /usr/local/bin/cpmount`
