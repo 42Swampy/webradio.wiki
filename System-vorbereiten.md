@@ -14,8 +14,7 @@ sudo apt-get install bluealsa
 sudo apt-get install ansiweather 
 ```
 * Headless Betrieb:
-  Leere Datei ssh erstellen
-  wpa_supplicant.conf erstellen:
+  In Bootpartition leere Datei `ssh` und `wpa_supplicant.conf` mit folgendem Inhalt erstellen:
   ```{r}country=DE
   ctrl_interface=/var/run/wpa_supplicant
   network={
