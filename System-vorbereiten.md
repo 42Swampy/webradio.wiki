@@ -12,8 +12,10 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
     ssid="Netzwerk Name"
     psk="WLAN Passwort"
   }
-  ```
-* ```{r}sudo apt-get update  
+  ```   
+
+* Noetige Programme und Bibliotheken installieren:
+  ```{r}sudo apt-get update  
   sudo apt-get update  
   sudo apt-get upgrade    
   sudo apt-get install mpd    
