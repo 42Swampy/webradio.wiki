@@ -2,6 +2,8 @@
 
 Basis: Raspbian Lite (Stretch)
 
+Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition vergroessern
+
 ```{r}sudo apt-get update  
 sudo apt-get update  
 sudo apt-get upgrade    
