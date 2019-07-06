@@ -29,12 +29,12 @@ sudo apt-get install ansiweather
 
 * Dateien in entsprechende Verzeichnisse kopieren       
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
-  /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)    
+  /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)   
+  /usr/local/bin/cpmount     
   /etc/mpd.conf    
   /etc/rc.local    
   /etc/udev/rules.d/usbstick.rules    
   /lib/systemd/system/usbstick-handler@.service    
-  /usr/local/bin/cpmount    
-  /lib/systemd/system/bluealsa.service  
-
+  /lib/systemd/system/bluealsa.service    
+  
 `sudo chmod 0777 /usr/local/bin/cpmount`
