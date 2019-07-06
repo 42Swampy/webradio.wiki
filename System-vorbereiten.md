@@ -21,7 +21,7 @@ sudo apt-get install ansiweather
   network={
     ssid="Netzwerk Name"
     psk="WLAN Passwort"
-    }
+  }
   ```
 
 * Dateien in das eigene Homeverzeichnis kopieren      
