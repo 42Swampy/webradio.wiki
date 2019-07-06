@@ -3,18 +3,7 @@
 Basis: Raspbian Lite (Stretch)
 
 Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition vergroessern
-
-```{r}sudo apt-get update  
-sudo apt-get update  
-sudo apt-get upgrade    
-sudo apt-get install mpd    
-sudo apt-get install mpc    
-sudo apt-get install python3-feedparser    
-sudo apt-get install python3-rpi.gpio    
-sudo apt-get install pmount     
-sudo apt-get install bluealsa 
-sudo apt-get install ansiweather 
-```
+   
 * Headless Betrieb:  
   In Bootpartition leere Datei `ssh` und `wpa_supplicant.conf` mit folgendem Inhalt erstellen:
   ```{r}country=DE
@@ -38,5 +27,17 @@ sudo apt-get install ansiweather
   /etc/udev/rules.d/usbstick.rules    
   /lib/systemd/system/usbstick-handler@.service    
   /lib/systemd/system/bluealsa.service    
-  
+   
+```{r}sudo apt-get update  
+sudo apt-get update  
+sudo apt-get upgrade    
+sudo apt-get install mpd    
+sudo apt-get install mpc    
+sudo apt-get install python3-feedparser    
+sudo apt-get install python3-rpi.gpio    
+sudo apt-get install pmount     
+sudo apt-get install bluealsa 
+sudo apt-get install ansiweather 
+```  
+   
 `sudo chmod 0777 /usr/local/bin/cpmount`
