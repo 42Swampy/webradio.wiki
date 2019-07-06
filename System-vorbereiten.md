@@ -13,6 +13,15 @@ sudo apt-get install pmount
 sudo apt-get install bluealsa 
 sudo apt-get install ansiweather 
 ```
+* Headless Betrieb:
+  Leere Datei ssh erstellen
+  wpa_supplicant.conf erstellen:
+  `country=DE`
+  `ctrl_interface=/var/run/wpa_supplicant`
+  `network={`
+    `ssid="Netzwerk Name"`
+    `psk="WLAN Passwort"`
+    `}`
 
 * Dateien in das eigene Homeverzeichnis kopieren      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
