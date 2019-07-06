@@ -14,16 +14,16 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   }
   ```
 * ```{r}sudo apt-get update  
-sudo apt-get update  
-sudo apt-get upgrade    
-sudo apt-get install mpd    
-sudo apt-get install mpc    
-sudo apt-get install python3-feedparser    
-sudo apt-get install python3-rpi.gpio    
-sudo apt-get install pmount     
-sudo apt-get install bluealsa 
-sudo apt-get install ansiweather 
-```     
+  sudo apt-get update  
+  sudo apt-get upgrade    
+  sudo apt-get install mpd    
+  sudo apt-get install mpc    
+  sudo apt-get install python3-feedparser    
+  sudo apt-get install python3-rpi.gpio    
+  sudo apt-get install pmount     
+  sudo apt-get install bluealsa 
+  sudo apt-get install ansiweather 
+  ```     
 * Dateien in das eigene Homeverzeichnis kopieren      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
   (./wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)    
