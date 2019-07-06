@@ -13,7 +13,7 @@ sudo apt-get install pmount
 sudo apt-get install bluealsa 
 sudo apt-get install ansiweather 
 ```
-* Headless Betrieb:
+* Headless Betrieb:  
   In Bootpartition leere Datei `ssh` und `wpa_supplicant.conf` mit folgendem Inhalt erstellen:
   ```{r}country=DE
   ctrl_interface=/var/run/wpa_supplicant
