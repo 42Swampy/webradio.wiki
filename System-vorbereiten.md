@@ -15,7 +15,8 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   ```   
 
 * Noetige Programme und Bibliotheken installieren:
-  ```{r}sudo apt-get update  
+  ```{r}
+  sudo apt-get update  
   sudo apt-get upgrade 
   sudo apt-get install alsa-base   
   sudo apt-get install alsa-utils   
