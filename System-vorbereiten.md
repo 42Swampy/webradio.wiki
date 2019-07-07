@@ -25,7 +25,8 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   sudo apt-get install python3-feedparser    
   sudo apt-get install python3-rpi.gpio    
   sudo apt-get install pmount     
-  sudo apt-get install bluealsa 
+  sudo apt-get install bluealsa   
+  sudo apt-get install bluetooth
   sudo apt-get install ansiweather    
   sudo apt-get install ntfs-3g hfsutils hfsprogs      
   ```     
