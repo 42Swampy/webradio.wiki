@@ -16,10 +16,9 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
 
 * Noetige Programme und Bibliotheken installieren:
   ```{r}sudo apt-get update  
-  sudo apt-get alsa-base   
-  sudo apt-get alsa-utils   
-  sudo apt-get update  
-  sudo apt-get upgrade    
+  sudo apt-get upgrade 
+  sudo apt-get install alsa-base   
+  sudo apt-get install alsa-base
   sudo apt-get install mpd    
   sudo apt-get install mpc    
   sudo apt-get install python3-feedparser    
