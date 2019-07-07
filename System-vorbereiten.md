@@ -30,6 +30,11 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   sudo apt-get install ansiweather    
   sudo apt-get install ntfs-3g hfsutils hfsprogs      
   ```     
+* Weitere Schritte:
+  ```{r}
+  sudo adduser pi bluetooth
+  sudo newgrp bluetooth
+  ```     
 * Dateien in das eigene Homeverzeichnis kopieren      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
   (./wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)    
