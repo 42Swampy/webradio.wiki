@@ -37,5 +37,5 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   /etc/mpd.conf    
   /etc/rc.local    
   /lib/systemd/system/systemd-udevd.service   
-* Basislautstaerke in alsamixer erhoehen
-  `alsamixer`
+* Basislautstaerke in alsamixer erhoehen    
+  `alsamixer`    
