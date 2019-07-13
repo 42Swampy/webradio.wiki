@@ -21,7 +21,7 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   ```{r}
   sudo apt update  
   sudo apt upgrade 
-  sudo apt install mpd mpc python3-feedparser python3-rpi.gpio usbmount bluealsa bluetooth   
+  sudo apt install mpd mpc python3-feedparser python3-rpi.gpio usbmount ansiweather bluealsa bluetooth   
 * Weitere Schritte:
   ```{r}
   sudo adduser pi bluetooth
