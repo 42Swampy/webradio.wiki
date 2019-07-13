@@ -29,7 +29,7 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   ```     
 * Dateien in das eigene Homeverzeichnis kopieren      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
-  (./wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)    
+  (~/wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)    
 
 * Dateien in entsprechende Verzeichnisse kopieren       
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
