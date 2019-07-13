@@ -1,6 +1,3 @@
-_(Diese Anleitung wird gerade staendig ueberarbeitet, da ich das Programm gerade unter Raspbian Buster einrichten moechte._
-_Bitte zu diesem Zeitpunkt noch nicht den Anweisungen folgen!)_
-
 ### System vorbereiten:
 
 Basis: Raspbian Lite (Buster)
