@@ -19,10 +19,9 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
 
 * Noetige Programme und Bibliotheken installieren:
   ```{r}
-  sudo apt-get update  
-  sudo apt-get upgrade 
-  sudo apt-get install mpd mpc python3-feedparser python3-rpi.gpio pmount bluealsa bluetooth ansiweather ntfs-3g hfsutils hfsprogs   
-  sudo apt-get install --no-install-recommends alsa-base alsa-utils pulseaudio pulseaudio-module-bluetooth bluez python-gobject python-dbus   
+  sudo apt update  
+  sudo apt upgrade 
+  sudo apt install mpd mpc python3-feedparser python3-rpi.gpio usbmount bluealsa bluetooth   
 * Weitere Schritte:
   ```{r}
   sudo adduser pi bluetooth
