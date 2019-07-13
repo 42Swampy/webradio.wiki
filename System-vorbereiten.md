@@ -3,7 +3,7 @@ _Bitte zu diesem Zeitpunkt noch nicht den Anweisungen folgen!)_
 
 ### System vorbereiten:
 
-Basis: Raspbian Lite (Stretch)
+Basis: Raspbian Lite (Buster)
 
 Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition vergroessern
    
