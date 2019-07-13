@@ -37,4 +37,5 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   /etc/mpd.conf    
   /etc/rc.local    
   /lib/systemd/system/systemd-udevd.service   
-`sudo chmod 0777 /usr/local/bin/cpmount`
+* Basislautstaerke in alsamixer erhoehen
+  `alsamixer`
