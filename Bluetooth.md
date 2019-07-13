@@ -3,7 +3,6 @@
   (in der Konsole starten)
   * power on
   * default-agent
-  * agent on
   * pairable on
   * scan on
   * scan off
