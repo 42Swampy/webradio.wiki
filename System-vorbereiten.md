@@ -35,7 +35,8 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
   /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)       
   /etc/mpd.conf    
-  /etc/rc.local    
+  /etc/rc.local  
+  /lib/systemd/system/bluealsa.service     
   /lib/systemd/system/systemd-udevd.service   
 * Basislautstaerke in alsamixer erhoehen    
   `alsamixer`    
