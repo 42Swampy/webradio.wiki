@@ -17,7 +17,6 @@
 ![Innenansicht4](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Innenansicht4.jpg)
 
 ### Radio Breadboard (für die ersten Versuche):
-(Display 20x4 statt 16x2 / Raspberry Pi Zero statt Raspberry Pi 1B)
 ![Versuchsaufbau_Steckplatine](https://github.com/42Swampy/webradio/blob/master/Bilder_Wiki/Versuchsaufbau_Steckplatine.jpg)
 
 ### Radio Platine:   
