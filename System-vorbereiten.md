@@ -40,7 +40,7 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
    ```{r}
    sudo chmod 644 /lib/systemd/system/webradio.service   
    sudo systemctl daemon-reload    
-   sudo systemctl enable webradio.service     
+   sudo systemctl enable webradio.service
    
 * Basislautstaerke in alsamixer erhoehen    
   `alsamixer`    
