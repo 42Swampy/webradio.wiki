@@ -32,8 +32,14 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
   /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)       
   /etc/mpd.conf    
-  /etc/rc.local  
+  /lib/systemd/system/webradio.service  
   /lib/systemd/system/bluealsa.service     
   /lib/systemd/system/systemd-udevd.service   
+   
+* Autostart ueber systemd einrichten
+  `sudo chmod 644 /lib/systemd/system/webradio.service
+   sudo systemctl daemon-reload    
+   sudo systemctl enable webradio.service`
+   
 * Basislautstaerke in alsamixer erhoehen    
   `alsamixer`    
