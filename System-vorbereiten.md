@@ -28,7 +28,7 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   https://github.com/42Swampy/webradio/tree/master/home/pi    
   _(~/wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)_    
    
-* Neueres usbmount installieren
+* Auf neueres usbmount aktualisieren    
   ```{r}
   sudo apt install ~/usbmount/usbmount_0.0.24_all.deb   
   ```     
