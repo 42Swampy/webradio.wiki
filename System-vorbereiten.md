@@ -29,7 +29,7 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   sudo apt install ~/usbmount/usbmount_0.0.24_all.deb
 * Dateien in entsprechende Verzeichnisse kopieren       
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
-  * /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)
+  * /usr/share/alsa/alsa.conf _(Nur bei USB-Soundkarte)_
   * /etc/rc.local _(nur bei Autostart mit alter Methode / webradio.service braucht hierfuer nicht kopiert werden)_     
   * /etc/mpd.conf    
   * /lib/systemd/system/webradio.service   
