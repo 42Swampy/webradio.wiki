@@ -24,11 +24,11 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   sudo adduser pi bluetooth
   sudo newgrp bluetooth
   ```     
-* Dateien in das eigene Homeverzeichnis kopieren      
+* Dateien in das eigene Homeverzeichnis kopieren:      
   https://github.com/42Swampy/webradio/tree/master/home/pi    
   _(~/wlan/wlan.sh nur nötig bei meinem alten Wlan-Stick: Edimax EW-7612UAn v1 (0bda:8172/Realtek RTL8191SU) / funktioniert nur bis Kernel 4.14)_    
    
-* Auf neueres usbmount aktualisieren    
+* Auf neueres usbmount aktualisieren:      
   ```{r}
   sudo apt install ~/usbmount/usbmount_0.0.24_all.deb   
   ```     
@@ -42,11 +42,11 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
   * /lib/systemd/system/bluealsa.service     
   * /lib/systemd/system/systemd-udevd.service   
    
-* Autostart ueber systemd einrichten   
+* Autostart ueber systemd einrichten:   
    ```{r}
    sudo chmod 644 /lib/systemd/system/webradio.service   
    sudo systemctl daemon-reload    
    sudo systemctl enable webradio.service
    
-* Basislautstaerke in alsamixer erhoehen    
+* Basislautstaerke in alsamixer erhoehen:    
   `alsamixer`    
