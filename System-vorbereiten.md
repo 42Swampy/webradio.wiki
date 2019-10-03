@@ -30,9 +30,10 @@ Mit `sudo raspi-config` die ueblichen Einstellungen vornehmen und Partition verg
 
 * Dateien in entsprechende Verzeichnisse kopieren       
   https://github.com/42Swampy/webradio/tree/master/Systemdateien    
-  /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)       
+  /usr/share/alsa/alsa.conf (Nur bei USB-Soundkarte)
+  /etc/rc.local (nur bei Autostart mit alter Methode / webradio.service braucht hierfuer nicht kopiert werden)     
   /etc/mpd.conf    
-  /lib/systemd/system/webradio.service  
+  /lib/systemd/system/webradio.service (Autostart mit systemd)   
   /lib/systemd/system/bluealsa.service     
   /lib/systemd/system/systemd-udevd.service   
    
