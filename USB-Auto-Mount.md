@@ -1,4 +1,4 @@
-_Die folgenden Schritte sind nicht mehr noetig, da es wieder mit usbmount funktioniert!_
+_Die folgenden Schritte sind nicht mehr noetig, da es wieder mit usbmount (neuere Version) funktioniert!_
 
 (Eine Zwischenlösung, da `usbmount` unter Raspbian Stretch nicht mehr funktionierte. Jetzt scheint es aber gefixt zu sein.)
 
